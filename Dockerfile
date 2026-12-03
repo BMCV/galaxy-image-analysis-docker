@@ -1,7 +1,7 @@
 # Galaxy Image Analysis — Docker Image
 # https://github.com/bgruening/docker-galaxy?tab=readme-ov-file#extending-the-docker-image--toc
 
-FROM quay.io/bgruening/galaxy:25.1.1
+FROM quay.io/bgruening/galaxy:26.1
 LABEL org.opencontainers.image.authors="leonid.kostrykin@bioquant.uni-heidelberg.de"
 ENV GALAXY_CONFIG_BRAND="Galaxy Image Analysis"
 
