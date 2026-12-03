@@ -32,6 +32,7 @@ sections:
   - imgteam/slice_image
   - imgteam/split_image
   - imgteam/imagecoordinates_flipaxis
+  - imgteam/cv2_extract_frames
 
 - name: Segmentation / Object Detection
   tools:
@@ -70,6 +71,7 @@ sections:
   - imgteam/iscc_sum_similarity
   - imgteam/iscc_sum_verify
   - imgteam/iscc_sum
+  - imgteam/2d_add_label
 
 - name: Text Manipulation
   tools:
@@ -85,3 +87,4 @@ sections:
 - name: Expression Tools
   tools:
   - iuc/compose_text_param
+  - imgteam/parse_image_metadata

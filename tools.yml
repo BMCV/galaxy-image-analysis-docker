@@ -11,7 +11,7 @@ tools:
   owner: imgteam
   revisions:
   - db2771bab06d
-  tool_panel_section_label: Miscellaneous
+  tool_panel_section_label: Visualization and Validation
 - name: 2d_auto_threshold
   owner: imgteam
   revisions:
@@ -126,7 +126,7 @@ tools:
   owner: imgteam
   revisions:
   - b45c76394bb0
-  tool_panel_section_label: Miscellaneous
+  tool_panel_section_label: Image Conversion
 - name: detection_viz
   owner: imgteam
   revisions:
@@ -231,7 +231,7 @@ tools:
   owner: imgteam
   revisions:
   - 96771bf8ed2f
-  tool_panel_section_label: Miscellaneous
+  tool_panel_section_label: Expression Tools
 - name: permutate_axis
   owner: imgteam
   revisions:
