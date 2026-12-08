@@ -25,4 +25,11 @@ Running the container:
  ```
 or just `galaxy-image-analysis` for the locally built image.
 
+To enable hardware acceleration using an NVIDIA GPU, also include the parameters `--gpus all -e NVIDIA_VISIBLE_DEVICES=all -e NVIDIA_DRIVER_CAPABILITIES=graphics,compute`. In that case, the full command line is:
+```bash
+ docker run --rm --privileged -p 8080:80 -p 8021:21 -p 8022:22 \
+    --gpus all -e NVIDIA_VISIBLE_DEVICES=all -e NVIDIA_DRIVER_CAPABILITIES=graphics,compute \
+    kostrykin/galaxy-image-analysis:latest
+ ```
+
 Also see the [instructions for the Galaxy base image](https://github.com/bgruening/docker-galaxy?tab=readme-ov-file#table-of-contents-). 
