@@ -5,6 +5,14 @@
 
 Galaxy Image Analysis: https://github.com/BMCV/galaxy-image-analysis
 
+Updating the toolset:
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/fetch-tools.py tools.yml --extra_tools_file extra_tools.yml --verbose
+```
+
 Building the image:
 ```bash
 docker build -t galaxy-image-analysis .
