@@ -10,17 +10,17 @@ tools:
 - name: 2d_add_label
   owner: imgteam
   revisions:
-  - db2771bab06d
+  - 0bcaab78b27f
   tool_panel_section_label: Visualization and Validation
 - name: 2d_auto_threshold
   owner: imgteam
   revisions:
-  - 2ee04d2ebdcf
+  - fbbce5797b62
   tool_panel_section_label: Segmentation / Object Detection
 - name: 2d_feature_extraction
   owner: imgteam
   revisions:
-  - 519fad2c552a
+  - a0e858fbc33e
   tool_panel_section_label: Segmentation / Object Detection
 - name: 2d_filter_segmentation_by_features
   owner: imgteam
@@ -30,12 +30,12 @@ tools:
 - name: 2d_histogram_equalization
   owner: imgteam
   revisions:
-  - 99e0ef91ea5e
+  - a0fcfa70972e
   tool_panel_section_label: Image Processing
 - name: 2d_simple_filter
   owner: imgteam
   revisions:
-  - 59e9798010ce
+  - d6b86121783c
   tool_panel_section_label: Image Processing
 - name: add_line_to_file
   owner: bgruening
@@ -70,12 +70,12 @@ tools:
 - name: bioformats2raw
   owner: imgteam
   revisions:
-  - 51ff1667c499
+  - 2e5ee1a6aa65
   tool_panel_section_label: Image Conversion
 - name: clip_image
   owner: imgteam
   revisions:
-  - 53be9a7f94a6
+  - 0cbf5ff4c9ec
   tool_panel_section_label: Image Processing
 - name: color_deconvolution
   owner: imgteam
@@ -200,7 +200,7 @@ tools:
 - name: libcarna_render
   owner: imgteam
   revisions:
-  - 8fa86f0ebca2
+  - 909f08a54af5
   tool_panel_section_label: Visualization and Validation
 - name: mahotas_features
   owner: imgteam
@@ -300,7 +300,7 @@ tools:
 - name: rfove
   owner: imgteam
   revisions:
-  - 81b246085378
+  - 9dc2604377d5
   tool_panel_section_label: Segmentation / Object Detection
 - name: ridge_filter
   owner: imgteam
