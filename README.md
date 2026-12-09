@@ -32,4 +32,6 @@ To enable hardware acceleration using an NVIDIA GPU, also include the parameters
     kostrykin/galaxy-image-analysis:latest
  ```
 
+ You can also use the parameter `-e NATIVE_SPEC="--ntasks=1 --cpus-per-task=16 --share"` to specify the number of CPU cores allocated per task (16 in this example).
+
 Also see the [instructions for the Galaxy base image](https://github.com/bgruening/docker-galaxy?tab=readme-ov-file#table-of-contents-). 
